@@ -14,14 +14,6 @@
     margin-top: 1.7em;
   }
 
-  a {
-    @media screen and (min-width: 1024px) {
-      &:hover {
-        opacity: 0.5;
-      }
-    }
-  }
-
   strong,
   b {
     font-weight: 600;

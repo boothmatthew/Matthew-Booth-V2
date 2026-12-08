@@ -58,7 +58,7 @@
         {/each}
 
         <li>
-          <a href={loggedIn ? '/private' : '/login'} class={isPrivate ? '' : 'text-accent'}>Private</a>
+          <a href={loggedIn ? '/private' : '/login'} class={isPrivate ? '' : 'text-accent'}>{loggedIn ? 'Private' : 'Login'}</a>
         </li>
 
         {#if loggedIn && isPrivate}

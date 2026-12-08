@@ -17,7 +17,7 @@
 <a href="/" class="absolute top-0 left-0 px-base py-line">{siteTitle}</a>
 
 <section class="grid place-items-center min-h-svh px-base py-line">
-  <form method="post" action="?/login" use:enhance class="flex flex-col gap-line w-full max-w-[32rem]">
+  <form method="post" action="?/login" use:enhance class="flex flex-col gap-[.5lh] w-full max-w-[32rem]">
     {#if loginText?.length}
       <div class="rich-text">
         <Portable value={loginText} />

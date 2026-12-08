@@ -5,7 +5,7 @@ Tailwind Vars
 */
 
 @theme {
-  --text-sm: clamp(0.8rem, round(1.5vw, 0.1rem), 1.2rem);
+  --text-sm: clamp(0.8rem, round(1vw, 0.1rem), 1rem);
   --text-sm--line-height: 1.25;
   --text-base: 1.5rem;
   --text-base--line-height: 1.2;
@@ -16,7 +16,7 @@ Tailwind Vars
   --color-white: #fafafa;
 
   --color-grey-1: #f7f7f7;
-  --color-grey-2: #eee;
+  --color-grey-2: #f3f3f3;
   --color-accent: rgba(0, 0, 0, 0.35);
 
   --spacing-xs: 0.5rem;
@@ -25,7 +25,7 @@ Tailwind Vars
   --spacing-base: 2rem;
   --spacing-line: 1lh;
   --spacing-grid-gap-sm: max(5svw, 4rem);
-  --spacing-grid-gap-base: max(5svw, 8rem);
+  --spacing-grid-gap-base: max(5svw, 3lh);
 
   --border-radius-sm: 0.4rem;
 
@@ -372,16 +372,15 @@ Entries Container
       margin-top: 30px;
       grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
 
-      @media (min-width: 480px) {
-        grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+      @media (width >= 480px) {
+        grid-template-columns: repeat(auto-fill, minmax(5lh, 1fr));
       }
 
-      @media (min-width: 768px) {
-        grid-template-columns: repeat(4, 1fr);
+      @media (width >= 640px) {
+        grid-template-columns: repeat(auto-fill, minmax(6lh, 1fr));
       }
 
-      @media (min-width: 1024px) {
-        grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+      @media (width >= 1024px) {
         column-gap: var(--spacing-grid-gap-base);
         row-gap: var(--spacing-grid-gap-base);
         margin-top: 2.5lh;

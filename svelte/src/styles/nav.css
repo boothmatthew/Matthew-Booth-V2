@@ -19,26 +19,4 @@
       }
     }
   }
-
-  .list-grid-toggle {
-    overflow: hidden;
-
-    span {
-      padding: 0.2rem 1rem;
-      border-radius: 0;
-      display: inline-block;
-      opacity: 0.4;
-
-      &.link-active {
-        background-color: var(--color-grey-2);
-        border-radius: var(--border-radius-sm);
-        opacity: 1;
-      }
-    }
-  }
-}
-
-a.list-grid-toggle {
-  border-radius: var(--border-radius-sm);
-  background-color: var(--color-grey-1);
 }
